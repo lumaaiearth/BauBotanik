@@ -27,6 +27,18 @@ Legende: ✅ frei nutzbar mit Namensnennung · ⚠️ prüfen/klären · ❌ nic
 
 ## Teil 2 – LUMA und unsere Arbeit
 
+**Rahmen (Malte, 20.12.):** Wir sind Profis für Stadtwald und Bodenleben, aber in der Baubotanik Anfänger. Das Buch sammelt öffentlich verfügbares Wissen, damit wir selbst experimentieren können. Teil 2 erzählt in 3 bis 4 Projektgeschichten, wer wir sind.
+
+| Projekt | Drive-Ordner | Offene Punkte |
+|---|---|---|
+| Sickingenstraße 3 (JOPE) | `9_S3 (Sickingenstraße 3) JOPE` | Interview: Jahr, Fläche, Arten, Besonderheit |
+| Raschdorfstraße 95 (JOPE) | `12_R95 (Raschdorfstraße) JOPE` | Interview |
+| Prinzenallee (JOPE) | `11_P85 (Prinzenallee) JOPE` | ⚠️ Ordner heißt P85, du hast Prinzenallee 68 gesagt. Welche Hausnummer stimmt? |
+| Tiny Forest Märkisches Viertel (BEW) | `4_MV (Märkisches Viertel) BEW:Vattenfall` | Hintergrund zur Tiny-Forest-Fläche und zum Weidendom (Teil 3) |
+
+Pro Geschichte: ein Aufmacherfoto, eine Vorher/Nachher-Doppelseite und ein Detail (Boden, Inokulant, Hände bei der Arbeit). Bilder vor der Auswahl in Originalauflösung sichten.
+
+
 | # | Motiv | Quelle | Rechte |
 |---|---|---|---|
 | 2.1 | Baustellenfotos Pflanzungen | Google Drive `3_LUMA`, Unterordner mit IMG_9114–9131 (30.11.2026, je 5–9 MB) und IMG_9158–9171 (03.12.2026, ca. 1 MB) | ✅ eigene, Motive noch nicht angesehen |
@@ -38,6 +50,8 @@ Legende: ✅ frei nutzbar mit Namensnennung · ⚠️ prüfen/klären · ❌ nic
 **Illustrationsideen:** Das Bodennahrungsnetz unter einem LUMA-Baum (Pilze, Bakterien, Collembolen, Bärtierchen, Regenwürmer) als ausklappbare Infografik 🍄. Vorher/Nachher-Schnitt durch einen „toten“ und einen inokulierten Stadtboden.
 
 ## Teil 3 – Beispielprojekt: unser Weidendom
+
+**Fakten (Malte):** Standort ist die Tiny-Forest-Fläche der BEW (Berliner Energie und Wärme) im Märkischen Viertel, Berlin. Gebaut aus heimischen Weiden. 🔶 Baujahr, Weidenarten und Maße noch erfragen.
 
 **Gefunden:** Drive-Ordner [`5_MV Willow Dome BEW`](https://drive.google.com/drive/folders/1UgU3cJ5nBPT6LBe3ldXJjDrS3VuQ2vGN) mit 12 Fotos:
 IMG_5051, 5054, 5056, 5074, 5120, 5131, 5240, 5247, 5250, 5254 und `Willow in full bloom.jpg`.
@@ -203,6 +217,6 @@ two friends standing under a vast living tree vault they planted decades ago, se
 
 1. Bleibt das Buch ein privates Geschenk, oder soll es veröffentlicht oder mehrfach verkauft werden? Davon hängt ab, wie streng wir bei ⚠️ sein müssen.
 2. Gibt es die Weidendom-Fotos in Originalauflösung? Wer hat `Willow in full bloom.jpg` aufgenommen?
-3. Wie heißt der Weidendom-Standort genau („BEW“), und wann wurde er gebaut?
+3. Wann wurde der Weidendom gebaut, welche Weidenarten, welche Maße?
 4. Welches Buchformat (Hoch, Quer, Quadrat, Größe)?
 5. Welcher Midjourney-Plan (wegen Stealth-Modus)?
