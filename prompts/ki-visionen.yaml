@@ -1,0 +1,44 @@
+# ─────────────────────────────────────────────────────────────
+#  Midjourney-Prompts für die Zukunftsvisionen
+#  Ablauf: Prompt hier entwerfen → in Midjourney generieren → bestes Bild als
+#  `datei` speichern → vorhanden: true → status: ausgewaehlt
+#
+#  Seitenverhältnisse für das Buchformat 23 × 30 cm:
+#    Einzelseite hoch:  --ar 23:30
+#    Doppelseite:       --ar 46:30   (mit Beschnitt: Bild etwas größer generieren
+#                                     bzw. hochskalieren, Ziel ≥ 300 dpi)
+#  ANNAHME: Midjourney-Version vor dem Generieren prüfen (aktuell --v 7?).
+#
+#  status: entwurf | generiert | ausgewaehlt
+# ─────────────────────────────────────────────────────────────
+
+vision-stadtkrone-2070:
+  kapitel: zukunft
+  datei: /bilder/ki/vision-stadtkrone-2070.png
+  vorhanden: false
+  platzhalter: /bilder/platzhalter/vision-stadtkrone-2070.png
+  format: doppelseite
+  status: entwurf
+  titel: Vision 2070 – Eine Innenstadt, deren Dächer und Fassaden von verwachsenen Platanen getragen werden.
+  prompt: >-
+    aerial view of a dense european inner city in 2070, buildings whose facades and
+    rooftops are structurally carried by living plane trees grown together into
+    lattice-like trunks, baubotanik architecture, steel nodes partially overgrown by bark,
+    pedestrians and cyclists on shaded green streets, birds and insects, soft morning light,
+    architectural photography, highly detailed, natural colors
+  parameter: "--ar 46:30 --style raw"
+
+vision-weidenhabitat:
+  kapitel: zukunft
+  datei: /bilder/ki/vision-weidenhabitat.png
+  vorhanden: false
+  platzhalter: /bilder/platzhalter/vision-weidenhabitat.png
+  format: hoch
+  status: entwurf
+  titel: Vision – Ein gewachsenes Wohnhabitat aus Weiden, das Menschen, Vögel, Fledermäuse und Insekten teilen.
+  prompt: >-
+    a small living house grown from hundreds of interwoven white willows (salix alba),
+    dome-shaped, translucent green canopy, wooden floor platforms inside, nesting boxes for
+    birds and bats integrated into the woven trunks, wildflower meadow around it, children
+    playing, golden hour, documentary photography, 50mm
+  parameter: "--ar 23:30 --style raw"

@@ -1,0 +1,52 @@
+# Literatur im Hayagriva-Format (https://github.com/typst/hayagriva)
+# Zitieren im Text mit @schluessel, z. B. @ludwig2019
+
+ludwig2019:
+  type: article
+  title: "Living bridges using aerial roots of ficus elastica – an interdisciplinary perspective"
+  author: ["Ludwig, Ferdinand", "Middleton, Wilfrid", "Gallenmüller, Friederike", "Rogers, Patrick", "Speck, Thomas"]
+  date: 2019
+  serial-number:
+    doi: "10.1038/s41598-019-48652-w"
+  parent:
+    type: periodical
+    title: Scientific Reports
+    volume: 9
+    issue: 12226
+  url: https://www.nature.com/articles/s41598-019-48652-w
+
+tum2018:
+  type: web
+  title: "Baubotanik: Prof. Ferdinand Ludwig erklärt, wie lebendige Gebäude entstehen"
+  author: Technische Universität München
+  date: 2018-06-27
+  url:
+    value: https://www.tum.de/aktuelles/alle-meldungen/pressemitteilungen/details/34765
+    date: 2026-12-20
+
+baunetz:
+  type: web
+  title: "Baubotanik"
+  author: BauNetz Wissen
+  parent:
+    type: web
+    title: "BauNetz Wissen: Stadt- und Dachbegrünung"
+  url:
+    value: https://www.baunetzwissen.de/stadt--und-dachbegruenung/fachwissen/grundlagen/baubotanik-8338408
+    date: 2026-12-20
+
+tum-turm:
+  type: web
+  title: "Baubotanik Tower – Neue Kunst am Ried 2009"
+  author: "TUM, Professur für Green Technologies in Landscape Architecture"
+  url:
+    value: https://arc.ed.tum.de/en/gtla/research/experimental-buildings/baubotanik-tower
+    date: 2026-12-20
+
+tum-kubus:
+  type: web
+  title: "Plane-Tree-Cube – Regional Horticultural Show Nagold 2012"
+  author: "TUM, Professur für Green Technologies in Landscape Architecture"
+  url:
+    value: https://www.arc.ed.tum.de/en/gtla/research/experimental-buildings/plane-tree-cube
+    date: 2026-12-20

@@ -1,0 +1,28 @@
+name: PDF bauen
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  pdf:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Typst installieren
+        run: |
+          curl -sSL https://github.com/typst/typst/releases/download/v0.15.1/typst-x86_64-unknown-linux-musl.tar.xz | tar xJ
+          sudo mv typst-x86_64-unknown-linux-musl/typst /usr/local/bin/
+          typst --version
+      - name: Platzhalter erzeugen
+        run: |
+          pip install pillow pyyaml
+          python3 scripts/platzhalter.py
+      - name: Entwurf und Druck-PDF bauen
+        run: |
+          ./scripts/build.sh
+          ./scripts/build.sh druck
+      - uses: actions/upload-artifact@v4
+        with:
+          name: baubotanik-pdf
+          path: build/*.pdf

@@ -1,0 +1,64 @@
+# ─────────────────────────────────────────────────────────────
+#  Bildquellen: jedes echte Foto und jede Illustration bekommt hier einen Eintrag.
+#  Der Bildnachweis am Buchende entsteht automatisch daraus.
+#
+#  Felder:
+#    datei        Pfad zum Originalbild (absolut ab Repo-Wurzel)
+#    vorhanden    true, sobald die Datei im Repo liegt – sonst wird der Platzhalter gesetzt
+#    platzhalter  wird von scripts/platzhalter.py erzeugt
+#    titel        Bildunterschrift / Beschreibung
+#    urheber      Fotograf*in
+#    lizenz       z. B. "Unsplash-Lizenz", "CC BY-SA 4.0", "© LUMA", "Genehmigung liegt vor"
+#    quelle       URL der Originalquelle (falls online)
+#    format       hoch | quer | doppelseite (nur für Platzhalter-Erzeugung)
+# ─────────────────────────────────────────────────────────────
+
+wurzelbruecke-panorama:
+  datei: /bilder/fotos/wurzelbruecke-meghalaya-panorama.jpg
+  vorhanden: true
+  platzhalter: /bilder/platzhalter/wurzelbruecke-panorama.png
+  format: doppelseite
+  titel: Lebende Wurzelbrücken über einem Dschungelfluss in Meghalaya, Indien. Gewachsen aus den Luftwurzeln des Gummibaums (Ficus elastica).
+  urheber: Abdullah Ahmad
+  lizenz: Unsplash-Lizenz
+  quelle: https://unsplash.com/photos/3CL9AICQWgQ
+
+wurzelbruecke-doppeldecker:
+  datei: /bilder/fotos/wurzelbruecke-doppeldecker.jpg
+  vorhanden: true
+  platzhalter: /bilder/platzhalter/wurzelbruecke-doppeldecker.png
+  format: hoch
+  titel: Die doppelstöckige Wurzelbrücke in Meghalaya, ein von Generationen gepflegtes lebendes Bauwerk.
+  urheber: Chirayu Sharma
+  lizenz: Unsplash-Lizenz
+  quelle: https://unsplash.com/photos/70_i5okixNs
+
+weidenblaetter:
+  datei: /bilder/fotos/weidenblaetter.jpg
+  vorhanden: true
+  platzhalter: /bilder/platzhalter/weidenblaetter.png
+  format: hoch
+  titel: Weidenlaub im Gegenlicht.
+  urheber: Markus Spiske
+  lizenz: Unsplash-Lizenz
+  quelle: https://unsplash.com/photos/4C015SN_nLs
+
+# ── Noch zu beschaffen (Platzhalter) ─────────────────────────
+
+platanenkubus:
+  datei: /bilder/fotos/platanenkubus-nagold.jpg
+  vorhanden: false
+  platzhalter: /bilder/platzhalter/platanenkubus.png
+  format: quer
+  titel: Der Platanenkubus in Nagold (ludwig.schönle, 2012). Junge Platanen in Pflanzcontainern auf sechs Ebenen wachsen zu grünen Wänden zusammen.
+  urheber: offen
+  lizenz: "OFFEN: Bildrechte bei ludwig.schönle / TUM anfragen"
+
+weidendom-luma:
+  datei: /bilder/fotos/weidendom-luma-01.jpg
+  vorhanden: false
+  platzhalter: /bilder/platzhalter/weidendom-luma.png
+  format: hoch
+  titel: Der LUMA-Weidendom.
+  urheber: LUMA
+  lizenz: © LUMA
