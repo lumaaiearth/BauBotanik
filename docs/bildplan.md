@@ -33,7 +33,7 @@ Legende: ✅ frei nutzbar mit Namensnennung · ⚠️ prüfen/klären · ❌ nic
 |---|---|---|
 | Sickingenstraße 3 (JOPE) | `9_S3 (Sickingenstraße 3) JOPE` | Interview: Jahr, Fläche, Arten, Besonderheit |
 | Raschdorfstraße 95 (JOPE) | `12_R95 (Raschdorfstraße) JOPE` | Interview |
-| Prinzenallee (JOPE) | `11_P85 (Prinzenallee) JOPE` | ⚠️ Ordner heißt P85, du hast Prinzenallee 68 gesagt. Welche Hausnummer stimmt? |
+| Prinzenallee 68 (JOPE) | `11_P85 (Prinzenallee) JOPE` (Ordnername vertippt, richtig ist Prinzenallee 68) | Interview |
 | Tiny Forest Märkisches Viertel (BEW) | `4_MV (Märkisches Viertel) BEW:Vattenfall` | Hintergrund zur Tiny-Forest-Fläche und zum Weidendom (Teil 3) |
 
 Pro Geschichte: ein Aufmacherfoto, eine Vorher/Nachher-Doppelseite und ein Detail (Boden, Inokulant, Hände bei der Arbeit). Bilder vor der Auswahl in Originalauflösung sichten.
